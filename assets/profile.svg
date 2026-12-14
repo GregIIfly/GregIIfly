@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="504" viewBox="0 0 940 504" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="15" role="img" aria-label="GregIIfly : whoami">
+<style>.c{animation:b 1s steps(1) infinite}@keyframes b{50%{opacity:0}}.led{animation:l 2.2s ease-in-out infinite}@keyframes l{50%{opacity:.25}}.flow{animation:f 1.4s linear infinite}@keyframes f{50%{opacity:.2}}.ln{opacity:0;animation:in .25s ease-out forwards}@keyframes in{to{opacity:1}}</style>
+<rect x=".5" y=".5" width="939" height="503" rx="10" fill="#0d1117" stroke="#30363d"/>
+<path d="M.5 10.5a10 10 0 0 1 10-10h919a10 10 0 0 1 10 10V44H.5z" fill="#161b22"/>
+<line x1=".5" y1="44" x2="939.5" y2="44" stroke="#30363d"/>
+<circle cx="22" cy="22.0" r="6" fill="#ff5f57"/>
+<circle cx="42" cy="22.0" r="6" fill="#febc2e"/>
+<circle cx="62" cy="22.0" r="6" fill="#28c840"/>
+<text x="470.0" y="27.0" font-size="13" fill="#6e7681" text-anchor="middle">GregIIfly@github: ~</text>
+<text x="28" y="74" fill="#c9d1d9"><tspan fill="#7ee787">GregIIfly@github</tspan><tspan fill="#6e7681">:</tspan><tspan fill="#79c0ff">~</tspan><tspan fill="#6e7681">$ </tspan>whoami</text>
+<text class="ln" style="animation-delay:0.15s" x="28" y="106" fill="#79c0ff" xml:space="preserve">               /\</text>
+<text class="ln" style="animation-delay:0.19s" x="28" y="128" fill="#79c0ff" xml:space="preserve">              |  |</text>
+<text class="ln" style="animation-delay:0.23s" x="28" y="150" fill="#79c0ff" xml:space="preserve">         ____/|  |\____</text>
+<text class="ln" style="animation-delay:0.27s" x="28" y="172" fill="#79c0ff" xml:space="preserve">        /_____ || _____\</text>
+<text class="ln" style="animation-delay:0.31s" x="28" y="194" fill="#79c0ff" xml:space="preserve">              |  |</text>
+<text class="ln" style="animation-delay:0.35s" x="28" y="216" fill="#79c0ff" xml:space="preserve">             /_/\_\</text>
+<text class="ln" style="animation-delay:0.39s" x="28" y="238" fill="#6e7681" xml:space="preserve"><tspan class="flow">                ┊</tspan></text>
+<text class="ln" style="animation-delay:0.43s" x="28" y="260" fill="#6e7681" xml:space="preserve"><tspan class="flow">                ┊</tspan></text>
+<text class="ln" style="animation-delay:0.47s" x="28" y="282" fill="#d2a8ff" xml:space="preserve">         ┌──────┴──────┐</text>
+<text class="ln" style="animation-delay:0.51s" x="28" y="304" fill="#d2a8ff" xml:space="preserve">       ┌─┴─┐         ┌─┴─┐</text>
+<text class="ln" style="animation-delay:0.55s" x="28" y="326" fill="#d2a8ff" xml:space="preserve">       │ <tspan class="led" fill="#7ee787">●</tspan> │─────────│ <tspan class="led" fill="#7ee787">●</tspan> │</text>
+<text class="ln" style="animation-delay:0.59s" x="28" y="348" fill="#d2a8ff" xml:space="preserve">       └─┬─┘         └─┬─┘</text>
+<text class="ln" style="animation-delay:0.63s" x="28" y="370" fill="#d2a8ff" xml:space="preserve">         │      ┌──────┘</text>
+<text class="ln" style="animation-delay:0.67s" x="28" y="392" fill="#d2a8ff" xml:space="preserve">       ┌─┴─┐  ┌─┴─┐</text>
+<text class="ln" style="animation-delay:0.71s" x="28" y="414" fill="#d2a8ff" xml:space="preserve">       │ <tspan class="led" fill="#7ee787">●</tspan> │──│ <tspan class="led" fill="#7ee787">●</tspan> │</text>
+<text class="ln" style="animation-delay:0.75s" x="28" y="436" fill="#d2a8ff" xml:space="preserve">       └───┘  └───┘</text>
+<text class="ln" style="animation-delay:0.60s" x="307.93" y="106" font-weight="700"><tspan fill="#7ee787">GregIIfly</tspan><tspan fill="#c9d1d9">@</tspan><tspan fill="#7ee787">github</tspan></text>
+<text class="ln" style="animation-delay:0.67s" x="307.93" y="128" fill="#6e7681">----------------</text>
+<text class="ln" style="animation-delay:0.74s" x="307.93" y="150" xml:space="preserve"><tspan fill="#ffa657" font-weight="700">OS</tspan><tspan fill="#6e7681">: </tspan><tspan fill="#c9d1d9">Windows · macOS · Linux</tspan></text>
+<text class="ln" style="animation-delay:0.81s" x="307.93" y="172" xml:space="preserve"><tspan fill="#ffa657" font-weight="700">Uptime</tspan><tspan fill="#6e7681">: </tspan><tspan fill="#c9d1d9">1 an, 7 mois, 22 jours</tspan></text>
+<text class="ln" style="animation-delay:0.88s" x="307.93" y="194" xml:space="preserve"><tspan fill="#ffa657" font-weight="700">Languages</tspan><tspan fill="#6e7681">: </tspan><tspan fill="#c9d1d9">Swift, TypeScript, Python, Java</tspan></text>
+<text class="ln" style="animation-delay:0.95s" x="307.93" y="216" xml:space="preserve"><tspan fill="#ffa657" font-weight="700">Focus</tspan><tspan fill="#6e7681">: </tspan><tspan fill="#c9d1d9">apps · web · réseau · self-hosting · game servers</tspan></text>
+<text class="ln" style="animation-delay:1.02s" x="307.93" y="238" xml:space="preserve"><tspan fill="#ffa657" font-weight="700">Projects</tspan><tspan fill="#6e7681">: </tspan><tspan fill="#c9d1d9">   Walyverse · Hopr · Framed · ReMux</tspan></text>
+<svg class="ln" style="animation-delay:1.02s" x="399.2" y="223" width="20" height="20" viewBox="0 0 100 100" fill="#f0f6fc"><path d="M4 15.16 L22.12 15.16 L34.67 54.33 L44.28 24.22 L55.72 24.22 L64.84 52.65 L64.96 52.61 L65.99 52.15 L77.88 15.16 L96 15.16 L86.84 43.77 L21.1 70.32Z"/><path d="M69.33 54.45 L69.44 54.4 L91.32 45.56 L78.74 84.84 L60.62 84.84 L54.48 65.74 L48.35 84.84 L29.53 84.84 L25.59 72.12Z"/></svg>
+<text class="ln" style="animation-delay:1.16s" x="307.93" y="282" xml:space="preserve"><tspan fill="#ffa657" font-weight="700">Commits</tspan><tspan fill="#6e7681">: </tspan><tspan fill="#c9d1d9">Too much</tspan></text>
+<text class="ln" style="animation-delay:1.23s" x="307.93" y="304" xml:space="preserve"><tspan fill="#ffa657" font-weight="700">Repos</tspan><tspan fill="#6e7681">: </tspan><tspan fill="#c9d1d9">13 and growing</tspan></text>
+<rect class="ln" style="animation-delay:1.37s" x="307.93" y="334" width="24" height="16" fill="#484f58"/>
+<rect class="ln" style="animation-delay:1.37s" x="333.93" y="334" width="24" height="16" fill="#ff7b72"/>
+<rect class="ln" style="animation-delay:1.37s" x="359.93" y="334" width="24" height="16" fill="#7ee787"/>
+<rect class="ln" style="animation-delay:1.37s" x="385.93" y="334" width="24" height="16" fill="#ffa657"/>
+<rect class="ln" style="animation-delay:1.37s" x="411.93" y="334" width="24" height="16" fill="#79c0ff"/>
+<rect class="ln" style="animation-delay:1.37s" x="437.93" y="334" width="24" height="16" fill="#d2a8ff"/>
+<rect class="ln" style="animation-delay:1.37s" x="463.93" y="334" width="24" height="16" fill="#56d4dd"/>
+<rect class="ln" style="animation-delay:1.37s" x="489.93" y="334" width="24" height="16" fill="#f0f6fc"/>
+<text x="28" y="468" fill="#c9d1d9"><tspan fill="#7ee787">GregIIfly@github</tspan><tspan fill="#6e7681">:</tspan><tspan fill="#79c0ff">~</tspan><tspan fill="#6e7681">$ </tspan><tspan class="c" fill="#c9d1d9">█</tspan></text>
+<text x="912" y="468" font-size="11" fill="#6e7681" text-anchor="end">maj 14/12/2026</text>
+</svg>
